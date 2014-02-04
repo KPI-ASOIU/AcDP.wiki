@@ -13,3 +13,8 @@ to `md5`:
 ```
 local   all             all                                     md5
 ```
+
+and then restart postresql:
+```
+➜  sudo service postgresql restart    
+```
