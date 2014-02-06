@@ -4,7 +4,7 @@ Then clone it on your computer:
 ```
 git clone git@github.com:your_nickname/AcDP.git
 ```
-### How to update project
+### How to update project to last version from main repository
 To get last version of project add KPI-ASOIU / AcDP to your remote repositories:
 ```
 git remote add alias_for_remote_repository git@github.com:KPI-ASOIU/AcDP.git
