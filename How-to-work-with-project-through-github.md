@@ -1,4 +1,4 @@
-### How to pull project
+### How to get project
 Fork it from KPI-ASOIU / AcDP to your projects by fork button.
 Then clone it on your computer:
 ```
