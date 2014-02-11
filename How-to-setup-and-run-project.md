@@ -36,4 +36,4 @@ Start rails server:
 ```
 rails s
 ```
-Adress: `http://localhost:3000`
+Address: `http://localhost:3000`
