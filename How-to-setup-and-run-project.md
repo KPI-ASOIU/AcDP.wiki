@@ -1,4 +1,3 @@
-# How to setup and run project
 ### Setup database
 First, install PostgreSQL and create role for project to access PostgreSQL:
 [How to setup PostgreSQL](https://github.com/KPI-ASOIU/AcDP/wiki/How-to-setup-PostgreSQL).
