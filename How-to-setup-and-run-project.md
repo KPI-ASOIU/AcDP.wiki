@@ -17,6 +17,7 @@ rake db:migrate
 rake db:seed
 ```
 (open db/seeds.rb to know user's login and password)
+
 **Create students**
 Open rails console:
 ```
