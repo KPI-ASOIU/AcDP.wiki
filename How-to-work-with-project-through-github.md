@@ -13,13 +13,13 @@ Fetch last version of project:
 ```
 git fetch --all
 ```
-**For working with Semantic UI version of the project do the following**
+**For working with Semantic UI version of the project do the following**<br/>
 Rebase your current branch to newest semantic version of the project:
 ```
 git rebase alias_for_remote_repository/dev-semantic
 git checkout -t alias_for_remote_repository/dev-semantic
 ```
-**For working with master version of the project do the following**
+**For working with master version of the project do the following**<br/>
 Rebase your current branch to newest master:
 ```
 git rebase alias_for_remote_repository/master
